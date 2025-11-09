@@ -1,0 +1,33 @@
+// search with location icon and looking good 
+// fix bugs, data structure good
+// text description
+// outfit change
+// bg change
+// temperature - just needs the color
+- customazation 
+// day/night look 
+/? looking good
+// flowers in the bg
+/? responsive
+// herning nuclear waste
+// different tree depending on the season
+
+drawing:
+- umbrella 
+// wind jacket
+// 4 outfits depanding on temp
+// backgrounds all in day and night:
+// snowy 
+// rainy
+- very hot
+// neutral 
+
+
+future improvements:
+- subtle animations, face frouning in the wind, tree shakes when clicked
+- particle effects of rain and snow with pixi or sth
+- bg to play with, flowers or sth like that
+- improve suggestions list
+- frog when it rains
+- lizard or sth in the sun if its hot
+- cat

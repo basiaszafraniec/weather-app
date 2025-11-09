@@ -1,0 +1,360 @@
+/* :root {
+    --bg-color: #dddcff;
+    --container-bg-color: #fdd3d3;
+    --border-color: #ea9560;
+    --text-color: #ffffff
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    transition: 1s;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Tiny5, serif;
+    color: var(--text-color);
+
+
+}
+
+button {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.icon {
+    width: 2rem;
+    height: 2rem;
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
+}
+
+.app {
+    color: var(--text-color);
+    aspect-ratio: 3 / 4;
+    width: clamp(250px, 60vmin, 700px);
+    height: auto;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    flex-direction: column;
+}
+
+.main-container {
+    background-color: var(--container-bg-color);
+    border: 2px solid var(--border-color);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    transition: all 0.25s ease;
+}
+
+
+
+
+
+.app-top {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.city-search {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 3rem;
+    background-color: var(--border-color);
+    cursor: pointer;
+    margin-top: 2rem;
+    width: 80%;
+    width: fit-content;
+    padding: 1rem;
+}
+
+.city-input {
+    font-family: Tiny5, serif;
+    font-size: 1.2em;
+    background-color: transparent;
+    border: none;
+    text-align: center;
+    cursor: pointer;
+    color: var(--text-color);
+}
+
+.city-input:focus {
+    outline: none;
+}
+
+.suggestions-list {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: var(--container-bg-color);
+    border: 2px solid var(--border-color);
+    border-top: none;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    font-family: Tiny5, serif;
+    color: var(--text-color);
+    z-index: 5;
+    font-size: 1.5rem;
+}
+
+.suggestions-list li {
+    padding: 0.5rem;
+    text-align: center;
+    cursor: pointer;
+    background-color: var(--container-bg-color);
+    transition: background-color 0.2s;
+}
+
+.suggestions-list li:hover {
+    background-color: var(--border-color);
+}
+
+
+.top-text {
+    font-size: 2rem;
+    margin: 0;
+    padding: 3rem;
+}
+
+
+.scene-container {
+    background-color: rgb(170, 211, 247);
+    border: 2px solid var(--border-color);
+    width: 80%;
+    aspect-ratio: 1/1;
+}
+
+.icons-under {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+#scene-canvas {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+.edit-btn {
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 20px;
+} */
+
+:root {
+    --window-bg: #fff8ec;
+    --border-color: #e3770e;
+    --margin-color: #f8c792;
+    --text-color: #ffffff;
+    --shadow: #9c4624;
+;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Tiny5", serif;
+    color: var(--text-color);
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
+    overflow: hidden;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.app {
+    background-color: var(--margin-color);
+    border: 4px solid var(--border-color);
+    box-shadow: 8px 8px var(--shadow);
+    aspect-ratio: 3 / 4;
+    width: 700px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    padding: 1rem;
+    transition: background-color 0.3s;
+}
+
+@media (max-width: 700px) {
+    .app {
+        width: 90vw;
+    }
+}
+
+.main-container {
+    width: 100%;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    gap: 1rem;
+    text-align: center;
+    border: solid 4px var(--border-color);
+    color: var(--border-color);
+    background-color: var(--window-bg);
+}
+
+.header {
+    border: solid 4px var(--border-color);
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0.5rem 0;
+    margin-bottom: 1rem;
+    background-color: var(--window-bg);
+    color: var(--border-color);
+}
+
+.city-search {
+    position: relative;
+    display: flex;
+    align-items: center;
+    background-color: var(--margin-color);
+    border: 4px solid var(--border-color);
+    padding: 0.4rem 1rem;
+    gap: 0.5rem;
+    cursor: pointer;
+    margin-top: 1rem;
+}
+
+.city-input {
+    font-family: Tiny5, serif;
+    font-size: 1rem;
+    background-color: transparent;
+    border: none;
+    text-align: center;
+    color: var(--text-color);
+    width: 8rem;
+    cursor: pointer;
+}
+
+.city-input:focus {
+    outline: none;
+}
+
+.icon {
+    width: 1.6rem;
+    min-height: 1.6rem;
+    height: 100%;
+    image-rendering: pixelated;
+
+}
+
+.edit-btn {
+    padding: 0.3rem;
+    cursor: pointer;
+    transition: transform 0.2s;
+    background-color: transparent;
+    border: none;
+}
+
+.edit-btn:hover {
+    transform: scale(1.1);
+}
+
+.suggestions-list {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: var(--window-bg);
+    border: 2px solid var(--border-color);
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    font-size: 1rem;
+    z-index: 10;
+}
+
+.suggestions-list li {
+    padding: 0.4rem;
+    transition: background-color 0.2s;
+}
+
+.suggestions-list li:hover {
+    background-color: var(--border-color);
+}
+
+.top-text {
+    font-size: 1.2rem;
+    line-height: 1.3;
+    max-width: 80%;
+}
+
+.scene-container {
+    background-color: rgb(170, 211, 247);
+    border: 4px solid var(--border-color);
+    aspect-ratio: 1 / 1;
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#scene-canvas {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+.icons-under {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 1.5rem;
+    font-size: 1rem;
+    width: 80%;
+
+}
+
+.bottom-icon{
+    height: 20px;
+}
+
+
+
+@media (max-width: 400px) {
+    .top-text {
+        font-size: 1rem;
+    }
+
+    .city-input {
+        font-size: 0.9rem;
+    }
+
+    .icon {
+        width: 1.3rem;
+        height: 1.3rem;
+    }
+}
