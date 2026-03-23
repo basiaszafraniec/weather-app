@@ -166,24 +166,23 @@ const Weather = () => {
         switch (timeOfDay) {
             case "morning":
                 body.style.backgroundColor = "#FFFAE3";
-                body.style.backgroundImage = "url(" + backgroundMorning + ")";
-                break;
+                body.style.backgroundImage = `url(${backgroundMorning})`; break;
             case "afternoon":
                 body.style.backgroundColor = "#FFF1C4";
-                body.style.backgroundImage = "url(" + backgroundAfternoon + ")";
+                body.style.backgroundImage = `url(${backgroundAfternoon})`; break;
 
                 break;
             case "evening":
                 body.style.backgroundColor = "#D3E3FF";
-                body.style.backgroundImage = "url(" + backgroundEvening + ")";
+                body.style.backgroundImage = `url(${backgroundEvening})`; break;
                 break;
             case "night":
                 body.style.backgroundColor = "#2C3E50";
-                body.style.backgroundImage = "url(" + backgroundNight + ")";
+                body.style.backgroundImage = `url(${backgroundNight})`; break;
                 break;
             default:
                 body.style.backgroundColor = "#FFFFFF";
-                body.style.backgroundImage = "url(" + backgroundMorning + ")";
+                body.style.backgroundImage = `url(${backgroundMorning})`; break;
         }
     }, [timeOfDay]);
 
@@ -205,7 +204,7 @@ const Weather = () => {
                                 if (e.key === "Enter") {
                                     search(cityInput);
                                     setIsEditing(false);
-                                }
+                                }``
                             }}
                         />
                         <button
